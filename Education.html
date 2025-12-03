@@ -1,0 +1,77 @@
+<DOCTYPE html>
+<html>
+<head><title>EDUCATIONAL</title></head>
+<body>
+<link rel="stylesheet"href="https://www.w3schools.com/w3css/5/w3.css">
+<body style="background-color:#f29bb9;">
+<body>
+           <a href="index.html">Home</a>
+           <a href="Biodata.html">Biodata</a>
+           <a href="Experience.html">Experience</a>
+           <a href="Education.html">Education</a>
+           <a href="Family.html">Family</a>
+           <a href="Gallery.html">Gallery</a>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet"
+href="https://www.w3schools.com/w3css/5/w3.css">
+<body>
+
+<div class="w3-container w3-green">
+<center><h1>EDUCATIONAL JOURNEY </h1></center>
+</div>
+
+<div class="w3-container">
+  <h2>My Journey</h2>
+  <p> This is my educational journey for 15 years from 2011-2026</p>
+</div>
+
+<div class="w3-bar w3-green">
+  <button class="w3-bar-item w3-button" onclick="openSchool('Kindergarten')">Kindergarten</button>
+  <button class="w3-bar-item w3-button" onclick="openSchool('Elementary School')">Elementary School</button>
+  <button class="w3-bar-item w3-button" onclick="openSchool('Secondary School')">Secondary School</button>
+  <button class="w3-bar-item w3-button" onclick="openSchool('University')">University</button>
+</div>
+
+<div id="Kindergarten" class="w3-container school">
+<h2 style="border: 1px solid green;">Kindergarten</h2>
+  <p>Kindergarten 5-6 years old: early childhood education</p>
+</div>
+
+
+<div id="Elementary School" class="w3-container school" style="display:none">
+  <h2 style="border: 1px solid green;">Elementary School</h2>
+  <p>SK Sungai Rusa 7-12 years old: Elementary school years</p> 
+</div>
+
+
+<div id="Secondary School" class="w3-container school" style="display:none">
+  <h2 style="border: 1px solid green;">Secondary School</h2>
+<ul>
+  <li>Penang Sport School 13-14 years old: Being a full athlete</li>
+  <li>SMK Seri Nibong 15-18 years old: Graduate After SPM is done</li>
+</ul> 
+</div>
+
+
+<div id="University" class="w3-container school" style="display:none">
+  <h2 style="border: 1px solid green;">University</h2>
+  <p>18-21 years old:Persuade University for my Diploma in Information Management</p>
+</div>
+
+
+<script>
+function openSchool(schoolName) {
+  var i;
+  var x = document.getElementsByClassName("school");
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";  
+  }
+  document.getElementById(schoolName).style.display = "block";  
+}
+</script>
+
+
+
+</body>
+</html>
